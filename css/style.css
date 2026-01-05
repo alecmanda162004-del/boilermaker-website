@@ -79,3 +79,34 @@ footer {
     font-size: 16px;
   }
 }
+/* SERVICES CARDS */
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr; /* Mobile: cards stacked */
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.card {
+  background: #2a2a2a;
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 4px solid #f97316; /* accent orange */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+@media (min-width: 768px) {
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 cards per row */
+  }
+}
+
+@media (min-width: 1024px) {
+  .card-grid {
+    grid-template-columns: repeat(3, 1fr); /* 3 cards per row */
+  }
+}
