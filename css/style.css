@@ -166,3 +166,30 @@ footer {
   box-shadow: 0 4px 10px rgba(0,0,0,0.4);
   z-index: 1000;
 }
+/* BUTTONS */
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  background: #f97316;
+  color: #fff;
+  padding: 12px 20px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* FLOATING WHATSAPP BUTTON */
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25D366;
+  color: #fff;
+  font-size: 24px;
+  padding: 14px 16px;
+  border-radius: 50%;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+  z-index: 1000;
+}
