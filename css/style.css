@@ -117,3 +117,22 @@ nav a:hover {
   margin-top: 15px;
   color: #0d6efd;
 }
+/* CONTACT PAGE DESKTOP LAYOUT */
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.contact-info, .contact-cta {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.call-btn {
+  margin-left: 10px;
+}
