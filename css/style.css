@@ -169,3 +169,347 @@ nav a:hover {
 .testimonials h2 {
   text-align: center;
 }
+/* CALL TO ACTION STYLING */
+.cta-section {
+  background: #0d47a1; /* deep blue */
+  color: white;
+  padding: 50px 30px;
+  text-align: center;
+  border-radius: 12px;
+  margin: 40px 0;
+  box-shadow: 0 0 12px rgba(0,0,0,0.2);
+}
+
+.cta-section p {
+  font-size: 1.2rem;
+  margin: 15px 0;
+}
+
+.cta-buttons {
+  margin-top: 25px;
+}
+
+.cta-buttons .btn {
+  background: #25D366; /* WhatsApp green */
+  margin: 0 10px;
+  padding: 15px 25px;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.cta-buttons .btn:hover {
+  opacity: 0.85;
+}
+
+.cta-buttons .call-btn {
+  background: #ff5722; /* Orange for Call button */
+}
+/* ABOUT PAGE STYLING */
+.about-content {
+  margin: 40px 0;
+}
+
+.about-card {
+  background: white;
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  line-height: 1.6;
+}
+
+.about-card h3 {
+  margin-top: 25px;
+  color: #0d47a1;
+}
+
+.about-card ul {
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+.about-card li {
+  margin-bottom: 6px;
+}
+/* SITE FOOTER */
+.site-footer {
+  background: #0d47a1; /* deep blue */
+  color: white;
+  text-align: center;
+  padding: 25px 20px;
+  margin-top: 50px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+.site-footer a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 5px;
+  transition: 0.3s;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}
+.btn i {
+  margin-right: 8px; /* space between icon and text */
+}
+/* SOCIAL MEDIA ICONS */
+a i.fab {
+  margin-right: 8px; /* space between icon and text */
+}
+
+a:hover i.fab {
+  color: #1877f2; /* Facebook blue on hover */
+}
+/* HERO SECTION WITH BACKGROUND IMAGE */
+.hero {
+  background-image: url('../images/hero-bg.jpg'); /* path to your image */
+  background-size: cover;      /* make it fill the section */
+  background-position: center; /* center the image */
+  background-repeat: no-repeat;
+  color: white;                /* text color */
+  padding: 120px 40px;         /* increase padding for desktop hero */
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.1);
+  position: relative;
+}
+
+/* Optional: add a subtle overlay for better text readability */
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0, 0, 0, 0.4); /* semi-transparent black overlay */
+  border-radius: 12px;
+}
+
+.hero h2, .hero p {
+  position: relative; /* ensures text appears above overlay */
+  z-index: 1;
+}
+@media screen and (max-width: 768px) {
+  .hero {
+    padding: 80px 20px;
+  }
+}
+
+/* BODY BACKGROUND IMAGE */
+body {
+  background-image: url('../images/body-bg.jpg'); /* your chosen image */
+  background-size: cover;       /* fill the screen */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* optional: stays fixed while scrolling */
+  font-family: Arial, sans-serif; /* keep text readable */
+}
+
+/* Optional: add a subtle overlay for all pages */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(255,255,255,0.9); /* white semi-transparent overlay */
+  z-index: -1; /* behind all content */
+}
+
+.hero {
+  background-image: url('../images/hero-bg.jpg'); /* your hero image */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  padding: 120px 40px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.1);
+  position: relative; /* required for overlay positioning */
+  overflow: hidden;
+}
+
+/* Overlay */
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0, 0, 0, 0.4); /* semi-transparent dark overlay */
+  z-index: 0; /* must be BELOW the text/buttons */
+  border-radius: 12px;
+}
+
+/* Ensure text and buttons appear above overlay */
+.hero h2,
+.hero p,
+.hero-buttons {
+  position: relative;
+  z-index: 1;
+}
+
+/* Buttons container */
+.hero-buttons {
+  margin-top: 30px;
+}
+
+/* Buttons */
+.hero-buttons .btn {
+  margin: 0 10px;
+  padding: 15px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.3s;
+  color: white;
+}
+
+/* WhatsApp button color */
+.hero-buttons .whatsapp-btn {
+  background-color: #25D366;
+}
+
+/* Book button color */
+.hero-buttons .btn:not(.whatsapp-btn) {
+  background-color: #ff5722;
+}
+
+.hero-buttons .btn:hover {
+  opacity: 0.85;
+}
+/* CTA Section */
+.cta-section {
+  background: #f5f5f5; /* light gray background */
+  padding: 50px 30px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.1);
+  position: relative; /* ensures buttons stay above any overlay */
+}
+
+/* Buttons container */
+.cta-buttons {
+  margin-top: 25px;
+  position: relative; /* ensures clickable buttons */
+  z-index: 1;
+}
+
+/* Buttons */
+.cta-buttons .btn {
+  display: inline-block;
+  margin: 0 10px;
+  padding: 15px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+/* Call button */
+.cta-buttons .call-btn {
+  background-color: #ff5722;
+}
+
+/* WhatsApp button */
+.cta-buttons .whatsapp-btn {
+  background-color: #25D366;
+}
+
+/* Hover effect */
+.cta-buttons .btn:hover {
+  opacity: 0.85;
+}
+.hero, .cta-section {
+  position: relative; /* required for overlay */
+  color: white; /* makes text white */
+}
+
+/* Overlay */
+.hero::before, .cta-section::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0, 0, 0, 0.4); /* semi-transparent dark overlay */
+  z-index: 0; /* behind text */
+  border-radius: 12px;
+}
+
+/* Text and buttons above overlay */
+.hero h2, .hero p, .hero-buttons,
+.cta-section h2, .cta-section p, .cta-buttons {
+  position: relative;
+  z-index: 1;
+}
+.hero {
+  position: relative;
+  color: white;
+  text-align: center;
+  padding: 120px 40px;
+  border-radius: 12px;
+  overflow: hidden;
+
+  /* Background image of engineer */
+  background-image: url('../images/boiler.jpeg');
+  background-size: cover;         /* cover full section */
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Optional dark overlay so text is readable */
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0, 0, 0, 0.4); /* adjust opacity */
+  z-index: 0;
+  border-radius: 12px;
+}
+
+/* Ensure text and buttons are above overlay */
+.hero h2,
+.hero p,
+.hero-buttons {
+  position: relative;
+  z-index: 1;
+}
+
+/* Hero Buttons Styling (with background behind buttons) */
+.hero-buttons {
+  display: inline-flex;
+  gap: 15px;
+  padding: 15px 25px;
+  background-color: rgba(0, 0, 0, 0.5); /* semi-transparent black behind buttons */
+  border-radius: 12px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.hero-buttons .btn {
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.hero-buttons .whatsapp-btn {
+  background-color: #25D366;
+}
+
+.hero-buttons .btn:not(.whatsapp-btn) {
+  background-color: #ff5722;
+}
+
+.hero-buttons .btn:hover {
+  opacity: 0.85;
+}
