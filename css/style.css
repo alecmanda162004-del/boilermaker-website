@@ -159,3 +159,13 @@ nav a:hover {
   object-fit: cover;
   border-radius: 8px;
 }
+.logo-area img {
+  border-radius: 8px;
+}
+.testimonials {
+  margin-top: 60px;
+}
+
+.testimonials h2 {
+  text-align: center;
+}
